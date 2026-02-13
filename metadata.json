@@ -1,0 +1,7 @@
+{
+  "name": "Anushka.exe - Our Love Story",
+  "description": "A cinematic, interactive love timeline and Valentine's proposal for Anushka.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
